@@ -21,7 +21,7 @@ function Catagory() {
         lang: 'en'
       },
   headers: {
-    'x-rapidapi-key': 'f52bac0a66msh94f0f4a136efd71p19d203jsna37409c4d5b6',
+    'x-rapidapi-key': '3eef4f7e0fmshb990a3134291993p1476adjsnde478eaa128b',
     'x-rapidapi-host': 'real-time-news-data.p.rapidapi.com',
     'Content-Type': 'application/json'
   }

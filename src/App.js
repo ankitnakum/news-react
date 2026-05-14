@@ -10,7 +10,10 @@ import Contact from './Pages/Contact';
 import News from './Pages/News';
 import About from './Pages/About';
 
+
+
 function App() {
+
   return (
    <>
    <BrowserRouter>
@@ -24,6 +27,7 @@ function App() {
       <Route path='/news' element={<News/>} />
         <Route path='/about' element={<About/>} />
       <Route path='/contact' element={<Contact/>} />
+     
     </Routes>
     <Footer/>
     </BrowserRouter>
